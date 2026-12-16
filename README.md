@@ -1,11 +1,31 @@
-# ucm-concept-image
+# Ubuntu Core Manager concept image
+
+
 
 ## Building the image
+
+Download the two artifacts from this git repo (or clone the whole thing), then you can build the image with the command below.
+If you want to use it with the graphical installer it is recommended to compress it with xz to keep the requirements for the 
+install media low (the installer works with plain .img files too in case you do not care about space).
 
     ubuntu-image snap --verbose --snap ./pc_24-ucm-0.2_amd64.snap ucm-installer-uc24-amd64.model
     xz --threads=8 --verbose --fast uc24-ucm-installer-amd64.img
 
 ## Wrapping the installer
 
-    sudo scripts/build-image.sh --image /path/to/ubuntu-core.img.xz
+Get the installer code
 
+    git clone https://github.com/ogra1/core-installer.git
+    cd core-installer
+
+Then build the image pointing to the above artifact from the `ubuntu-image` command
+
+    sudo scripts/build-image.sh --image /path/to/ubuntu-core.img.xz
+    mv build/core-installer-stick.img ubuntu-core24-ucm-amd64-install.img
+
+## Writing the image to disk
+
+If your USB key is /dev/sda, use the command below ... adjust the device node name for other places
+(do not write to partitions like `sda1` !)
+
+    sudo dd if=ubuntu-core24-ucm-amd64-install.img of=/dev/sda bs=32M status=progress
