@@ -1,6 +1,13 @@
 # Ubuntu Core Manager concept image
 
+A concept image that bundles Ubuntu Core Manager and will give you a full graphical Ubuntu core experience.
+Ubuntu Core Manager provides GUI options for every snap command through the snapd REST API and allows you to manage your server appliance in a graphical way.
 
+The image was created using the model assertion and gadget snap provided in this repo (everything else comes as is from the snap store).
+
+The model assertion was created using https://snapcraft.io/model-builder, the gadget was made using https://snapcraft.io/gadget-editor
+
+Both artifacts can be imported in the above tools to modify them if desired.
 
 ## Building the image
 
@@ -25,7 +32,7 @@ Then build the image pointing to the above artifact from the `ubuntu-image` comm
 
 ## Writing the image to disk
 
-If your USB key is /dev/sda, use the command below ... adjust the device node name for other places
+If your USB key is /dev/sda, use the command below as is... adjust the device node name for other places
 (do not write to partitions like `sda1` !)
 
     sudo dd if=ubuntu-core24-ucm-amd64-install.img of=/dev/sda bs=32M status=progress
