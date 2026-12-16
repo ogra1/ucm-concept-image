@@ -9,6 +9,9 @@ The model assertion was created using https://snapcraft.io/model-builder, the ga
 
 Both artifacts can be imported in the above tools to modify them if desired.
 
+<img width="2794" height="1754" alt="image" src="https://github.com/user-attachments/assets/112f90f5-cda1-4b28-98fa-897d0c6933db" />
+<img width="2794" height="1754" alt="image" src="https://github.com/user-attachments/assets/a31a8b7c-2eb4-4f32-aab9-17a694061d99" />
+
 ## Building the image
 
 Download the two artifacts from this git repo (or clone the whole thing), then you can build the image with the command below.
