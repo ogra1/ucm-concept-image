@@ -1,0 +1,63 @@
+type: model
+authority-id: QfOqF7d2M1Pk2O0SbEKqTdB9Ry2aI0BP
+series: 16
+brand-id: QfOqF7d2M1Pk2O0SbEKqTdB9Ry2aI0BP
+model: ucm-installer-uc24-amd64
+architecture: amd64
+base: core24
+grade: dangerous
+serial-authority:
+  - generic
+snaps:
+  -
+    default-channel: latest/stable
+    id: PMrrV4ml8uWuEUDBT8dSGnKUYbevVhc4
+    name: snapd
+    type: snapd
+  -
+    default-channel: latest/stable
+    id: dwTAh7MZZ01zyriOZErqd1JynQLiOGvM
+    name: core24
+    type: base
+  -
+    default-channel: 24/stable
+    id: pYVQrBcKmBa0mZ4CCN7ExT6jH8rY1hza
+    name: pc-kernel
+    type: kernel
+  -
+    default-channel: 24/stable
+    id: UqFziVZDHLSyO3TqSWgNBoAdHbLI4dAH
+    name: pc
+    type: gadget
+  -
+    default-channel: latest/stable
+    id: HyhSEBPv3vHsW6uOHkQR384NgI7S6zpj
+    name: mesa-2404
+    presence: required
+    type: app
+  -
+    default-channel: 24/stable
+    id: BPZbvWzvoMTrpec4goCXlckLe2IhfthK
+    name: ubuntu-frame
+    presence: required
+    type: app
+  -
+    default-channel: 24/stable
+    id: K3ecnGLtTgJcrQCy11YIYGKAPv1THNhD
+    name: ubuntu-core-manager
+    presence: required
+    type: app
+storage-safety: prefer-encrypted
+timestamp: 2026-12-16T19:20:44Z
+sign-key-sha3-384: dwOthmoObmQnfin8roJou5VnEhFNDxUP7bOPid5xULmNhqs5JZ8EtZMNZrCsfylp
+
+AcLBcwQAAQoAHRYhBA520C0bofwnEI9gwTeaY3x/R+nMBQJrIuSMAAoJEDeaY3x/R+nMe3IP/0Hs
+9GMEdaQ0sEzpcSNJxe2gbviSwAnxWs6hrbA2fcW+qPnn7NgaQamezyko+ECen4PZx2PdRmYHbtuV
+on3OZZriLqAn4CrwN5vnlN+hZGNwsfDKDKmrAa+3zSLVxQEhBIy4c/1Agl6Eq96Z4wdm6w9I+TtD
+48ekjZdvu7eiDtmm+LJpvLlODA8hdYLae9iN9n149UasEHkVO6caZ/bxi/Ap5z919gfAANZx8OmI
+kLtd4dVGI4XsjDRKw7XvtXGsr7mkTLIFzU/XYnhPNFcNDhi/s+bupzgFBxSskAtpipWvkzA4pPvY
+OsTIk7RH9fKcvKH5wzraicRIDxYXbbSTJcbYMqh/2iXqyak3LiOWV9sQV2cK63U38CdI+Ubjrd8l
+u3LgZXCealHbqgXNlmLvB4SFpjcdNzTLBmbC08auJg/EYks9MyZ8N/GlnZOrYcldif/2Jl64AZaE
+PlJ3PMrPfrEki3AN1zPUbtD/Ur63yRLS3ASQvkSUVJ/Lej5q9Vb0Wuz0+69+GQkopr699mcmNLqA
+yTT2aSOXRXvBXtsYaC79c+LsGSMzzS13OfHKNAIgq9t88fOQavZyVOcO9mH6JSFmBoxd/8MluYQh
+uitcFKjOOSsg4vXXBQklBzb0oFgGyW9ThddSIk6E75/mHEDPS4fLMxUTAXVsh7lY2HGVfbLX
