@@ -1,6 +1,6 @@
 # Ubuntu Core Manager concept image
 
-A concept image that bundles Ubuntu Core Manager and will give you a full graphical Ubuntu core experience.
+A concept image that bundles [Ubuntu Core Manager](https://github.com/ogra1/ubuntu-core-manager) and will give you a full graphical Ubuntu core experience.
 Ubuntu Core Manager provides GUI options for every snap command through the snapd REST API and allows you to manage your server appliance in a graphical way.
 
 The image was created using the model assertion and gadget snap provided in this repo (everything else comes as is from the snap store).
