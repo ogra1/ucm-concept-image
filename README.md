@@ -10,6 +10,11 @@ The model assertion was created using https://snapcraft.io/model-builder, the ga
 Both artifacts can be imported in the above tools to modify them if desired.
 
 Download the latest version from the [Releases page](https://github.com/ogra1/ucm-concept-image/releases)
+There are two images to download:
+ - ubuntu-core24-ucm-amd64-install.img.xz - an image to write to USB stick to perform an install
+ - uc24-ucm-amd64.img.xz - a raw image you can use in a VM <br>(uncompress and grow it before first boot with something like `truncate -s +10G uc24-ucm-amd64.img`)
+
+## Screenshots
 
 <img width="2794" height="1754" alt="image" src="https://github.com/user-attachments/assets/112f90f5-cda1-4b28-98fa-897d0c6933db" />
 <img width="2794" height="1754" alt="image" src="https://github.com/user-attachments/assets/a31a8b7c-2eb4-4f32-aab9-17a694061d99" />
